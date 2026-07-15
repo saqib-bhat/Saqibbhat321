@@ -3,8 +3,8 @@
 
 <p align="center">
   <a href="https://my-portfolio-saqibbhat321s-projects.vercel.app/">🌐 Portfolio</a> ·
-  <a href="https://linkedin.com/in/saqib70241">💼 LinkedIn</a> ·
-  <a href="mailto:saqib70241@gmail.com">📧 Email</a>
+  <a href="https://linkedin.com/in/saqib70241">💼 linkedin.com/in/saqib70241</a> ·
+  <a href="mailto:saqib.bhat.x@gmail.com">📧 saqib.bhat.x@gmail.com</a>
 </p>
 
 <img align="right" alt="AI" width="450" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
