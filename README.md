@@ -68,7 +68,7 @@ MLflow • Docker • Docker Compose • Git • GitHub • pytest • Jupyter N
 
 ### 📫 Connect With Me
 
-📧 **Email:** [saqib70241@gmail.com](mailto:saqib70241@gmail.com)
+📧 **Email:** [saqib70241@gmail.com](mailto:saqib.bhat.x@gmail.com)
 💼 **LinkedIn:** [linkedin.com/in/saqib70241](https://linkedin.com/in/saqib70241)
 🌐 **Portfolio:** [my-portfolio-saqibbhat321s-projects.vercel.app](https://my-portfolio-saqibbhat321s-projects.vercel.app/)
 
