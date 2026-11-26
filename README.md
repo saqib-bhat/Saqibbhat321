@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://my-portfolio-saqibbhat321s-projects.vercel.app/">🌐 Portfolio</a> ·
-  <a href="https://linkedin.com/in/saqib70241">💼 linkedin.com/in/saqib70241</a> ·
+  <a href="https://linkedin.com/in/saqib-bhat-ai">💼 linkedin.com/in/saqib70241</a> ·
   <a href="mailto:saqib.bhat.x@gmail.com">📧 saqib.bhat.x@gmail.com</a>
 </p>
 
@@ -82,5 +82,5 @@ I enjoy combining business problem-solving with AI. My experience as an Operatio
 <img src="https://github-readme-stats.vercel.app/api?username=Saqibbhat321&show_icons=true&theme=default" />
 </p>
 <p align="left">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Saqibbhat321" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=saqib-bhat" />
 </p>
